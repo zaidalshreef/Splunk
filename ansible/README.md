@@ -100,7 +100,7 @@ ansible-playbook playbooks/deploy-forwarders.yml --limit swarm_workers
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `splunk_admin_password` | `SplunkAdmin@2025` | Splunk admin password |
+| `splunk_admin_password` | `CHANGE_ME` | Splunk admin password |
 | `splunk_indexer_ip` | `10.10.10.114` | Indexer IP address |
 | `splunk_indexer_port` | `9997` | Data receiving port |
 | `splunk_web_port` | `8000` | Web UI port |
