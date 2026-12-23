@@ -11,7 +11,7 @@
 
 # Configuration
 SPLUNK_HEC_URL="${SPLUNK_HEC_URL:-https://10.10.10.114:8088/services/collector/event}"
-SPLUNK_HEC_TOKEN="${SPLUNK_HEC_TOKEN:-a1b2c3d4-e5f6-7890-abcd-ef1234567890}"
+SPLUNK_HEC_TOKEN="${SPLUNK_HEC_TOKEN:-CHANGE_ME_HEC_TOKEN}"
 STATE_DIR="/var/lib/splunk-collector"
 BATCH_SIZE=100
 

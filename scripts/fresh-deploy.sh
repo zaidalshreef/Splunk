@@ -13,7 +13,7 @@ set -e
 
 # Configuration
 SPLUNK_HOST="10.10.10.114"
-SPLUNK_PASSWORD="SplunkAdmin123!"
+SPLUNK_PASSWORD="CHANGE_ME"
 SSH_KEY="~/.ssh/key_10.10.10.114"
 FORWARDER_HOSTS=("10.10.10.114" "10.10.10.115" "10.10.10.116" "10.10.10.117" "10.10.10.118")
 
@@ -212,7 +212,7 @@ main() {
     log "Splunk Web UI: http://$SPLUNK_HOST:8000"
     log "Username: admin"
     log "Password: $SPLUNK_PASSWORD"
-    log "HEC Token: a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+    log "HEC Token: CHANGE_ME_HEC_TOKEN"
     log "HEC URL: http://$SPLUNK_HOST:8088/services/collector"
     log "==========================================="
 }

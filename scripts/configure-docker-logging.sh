@@ -9,7 +9,7 @@
 set -e
 
 SPLUNK_HOST="${SPLUNK_HOST:-10.10.10.114}"
-SPLUNK_HEC_TOKEN="${SPLUNK_HEC_TOKEN:-a1b2c3d4-e5f6-7890-abcd-ef1234567890}"
+SPLUNK_HEC_TOKEN="${SPLUNK_HEC_TOKEN:-CHANGE_ME_HEC_TOKEN}"
 SSH_KEY="${SSH_KEY:-~/.ssh/key_10.10.10.114}"
 
 # Hosts to configure (all swarm nodes)
