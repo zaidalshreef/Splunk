@@ -302,7 +302,7 @@ Total Dashboards: **24** (20 original + 4-6 modern versions)
 **Splunk Web UI:**
 - URL: http://10.10.10.114:8000
 - Username: `admin`
-- Password: `SplunkAdmin@2025`
+- Password: `CHANGE_ME`
 
 **Modern Dashboards:**
 - 🔒 Security Command Center: `/app/search/01-security-overview-modern`

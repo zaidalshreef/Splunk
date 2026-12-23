@@ -1,5 +1,7 @@
 # Splunk SIEM Home Lab - Docker Swarm Deployment
 
+> Before deploying, replace every `CHANGE_ME` value with your own password or token.
+
 A comprehensive Splunk SIEM deployment for monitoring Docker Swarm clusters with Universal Forwarders collecting system logs, container logs, Docker metrics, and application logs.
 
 ## 🏗️ Architecture
@@ -104,7 +106,7 @@ nano config/environment.env
 ```
 URL: http://10.10.10.114:8000
 Username: admin
-Password: SplunkAdmin@2025
+Password: CHANGE_ME
 ```
 
 ## 📁 Repository Structure
@@ -147,8 +149,8 @@ splunk-homelab/
 
 | Service | URL | Username | Password |
 |---------|-----|----------|----------|
-| Splunk Web UI | http://10.10.10.114:8000 | admin | SplunkAdmin@2025 |
-| Management API | https://10.10.10.114:8089 | admin | SplunkAdmin@2025 |
+| Splunk Web UI | http://10.10.10.114:8000 | admin | CHANGE_ME |
+| Management API | https://10.10.10.114:8089 | admin | CHANGE_ME |
 
 ## 📊 Index Summary
 

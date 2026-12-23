@@ -9,8 +9,8 @@
 #
 # Web UI: http://10.10.10.114:8000
 # Username: admin
-# Password: SplunkAdmin123!
-# HEC Token: a1b2c3d4-e5f6-7890-abcd-ef1234567890
+# Password: CHANGE_ME
+# HEC Token: CHANGE_ME_HEC_TOKEN
 # =============================================================================
 
 services:
@@ -31,8 +31,8 @@ services:
     environment:
       - SPLUNK_START_ARGS=--accept-license
       - SPLUNK_GENERAL_TERMS=--accept-sgt-current-at-splunk-com
-      - SPLUNK_PASSWORD=SplunkAdmin123!
-      - SPLUNK_HEC_TOKEN=a1b2c3d4-e5f6-7890-abcd-ef1234567890
+      - SPLUNK_PASSWORD=CHANGE_ME
+      - SPLUNK_HEC_TOKEN=CHANGE_ME_HEC_TOKEN
     volumes:
       # Persistent data
       - splunk-etc:/opt/splunk/etc

@@ -23,7 +23,7 @@ The KV Store (MongoDB) requires certain CPU features that may not be available i
 ssh -i ~/.ssh/key_10.10.10.114 root@10.10.10.114
 
 # Disable KV Store
-docker exec splunk-enterprise /opt/splunk/bin/splunk disable kvstore -auth admin:SplunkAdmin@2025
+docker exec splunk-enterprise /opt/splunk/bin/splunk disable kvstore -auth admin:CHANGE_ME
 
 # Or add to server.conf
 docker exec splunk-enterprise bash -c 'echo "[kvstore]
@@ -300,7 +300,7 @@ docker exec splunk-enterprise tail -50 /opt/splunk/var/log/splunk/metrics.log
 
 ### Check Data Ingestion via REST API
 ```bash
-curl -sk -u admin:SplunkAdmin@2025 \
+curl -sk -u admin:CHANGE_ME \
   "https://10.10.10.114:8089/services/search/jobs/export" \
   -d search="search index=* | stats count by index, host" \
   -d output_mode=csv
@@ -308,7 +308,7 @@ curl -sk -u admin:SplunkAdmin@2025 \
 
 ### List All Indexes
 ```bash
-curl -sk -u admin:SplunkAdmin@2025 \
+curl -sk -u admin:CHANGE_ME \
   "https://10.10.10.114:8089/services/data/indexes" \
   -d output_mode=json | python3 -c "import sys,json; [print(e['name']) for e in json.load(sys.stdin)['entry']]"
 ```

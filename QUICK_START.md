@@ -85,7 +85,7 @@ Your Splunk SIEM is now monitoring:
 
 | Service | URL | Credentials |
 |---------|-----|-------------|
-| Splunk Web | https://INDEXER_IP:8000 | admin / SplunkAdmin@2025 |
+| Splunk Web | https://INDEXER_IP:8000 | admin / CHANGE_ME |
 
 ## Useful Searches
 
