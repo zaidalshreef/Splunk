@@ -7,7 +7,7 @@
 # -----------------------------------------------------------------------------
 splunk_version: "9.2.0"
 splunk_build: "1fff88043d5f"
-splunk_admin_password: "SplunkAdmin@2025"
+splunk_admin_password: "CHANGE_ME"
 
 # Splunk Enterprise (Indexer)
 splunk_indexer_ip: "10.10.10.114"
